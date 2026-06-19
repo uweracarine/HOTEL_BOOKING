@@ -1,0 +1,206 @@
+[
+  {
+    "id": "1",
+    "name": "Kigali Skyline Hotel",
+    "location": "Kigali, Rwanda",
+    "city": "Kigali",
+    "type": "Hotel",
+    "pricePerNight": 85,
+    "rating": 4.6,
+    "reviews": 348,
+    "amenities": ["Free WiFi", "Breakfast", "City View", "Air Conditioning", "24h Front Desk"],
+    "images": [
+      "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&auto=format&fit=crop"
+    ],
+    "description": "Modern hotel in the heart of Kigali with stunning city views. Enjoy world-class amenities and exceptional service in one of Africa's fastest-growing cities.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 85 },
+      { "name": "Deluxe Room", "capacity": 2, "price": 110 },
+      { "name": "Suite", "capacity": 4, "price": 160 }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Lake View Resort",
+    "location": "Gisenyi, Rwanda",
+    "city": "Gisenyi",
+    "type": "Resort",
+    "pricePerNight": 120,
+    "rating": 4.8,
+    "reviews": 512,
+    "amenities": ["Pool", "Free WiFi", "Spa", "Restaurant", "Beach Access"],
+    "images": [
+      "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&auto=format&fit=crop"
+    ],
+    "description": "Luxury lakeside resort on the shores of Lake Kivu. Relax with breathtaking views, a world-class spa, and an infinity pool overlooking the water.",
+    "roomTypes": [
+      { "name": "Deluxe Room", "capacity": 3, "price": 120 },
+      { "name": "Lake Suite", "capacity": 2, "price": 180 },
+      { "name": "Villa", "capacity": 6, "price": 300 }
+    ]
+  },
+  {
+    "id": "3",
+    "name": "Musanze Mountain Lodge",
+    "location": "Musanze, Rwanda",
+    "city": "Musanze",
+    "type": "Hotel",
+    "pricePerNight": 95,
+    "rating": 4.5,
+    "reviews": 214,
+    "amenities": ["Free WiFi", "Restaurant", "Mountain View", "Fireplace", "Parking"],
+    "images": [
+      "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&auto=format&fit=crop"
+    ],
+    "description": "Nestled in the Virunga Mountains near the gorilla trekking base, this cozy lodge offers a warm retreat after your adventures in the wild.",
+    "roomTypes": [
+      { "name": "Cozy Room", "capacity": 2, "price": 95 },
+      { "name": "Family Chalet", "capacity": 4, "price": 150 }
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Nyungwe Forest Hotel",
+    "location": "Nyungwe, Rwanda",
+    "city": "Nyungwe",
+    "type": "Resort",
+    "pricePerNight": 110,
+    "rating": 4.7,
+    "reviews": 176,
+    "amenities": ["Free WiFi", "Pool", "Restaurant", "Nature Walks", "Bar"],
+    "images": [
+      "https://images.unsplash.com/photo-1549294413-26f195200c16?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1506059612708-99d6c258160e?w=800&auto=format&fit=crop"
+    ],
+    "description": "Eco-luxury hotel on the edge of Nyungwe Forest, home to chimpanzees and rare birds. Guided canopy walks and rainforest tours available daily.",
+    "roomTypes": [
+      { "name": "Forest View Room", "capacity": 2, "price": 110 },
+      { "name": "Canopy Suite", "capacity": 2, "price": 165 }
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Akagera Safari Lodge",
+    "location": "Akagera, Rwanda",
+    "city": "Akagera",
+    "type": "Villa",
+    "pricePerNight": 200,
+    "rating": 4.9,
+    "reviews": 289,
+    "amenities": ["Game Drives", "Pool", "Free WiFi", "All-Inclusive", "Restaurant"],
+    "images": [
+      "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1523805009345-7448845a9e53?w=800&auto=format&fit=crop"
+    ],
+    "description": "Premier safari lodge inside Akagera National Park. Wake up to elephants and lions at your doorstep, with guided game drives morning and evening.",
+    "roomTypes": [
+      { "name": "Safari Tent", "capacity": 2, "price": 200 },
+      { "name": "Luxury Chalet", "capacity": 2, "price": 280 },
+      { "name": "Family Cottage", "capacity": 5, "price": 350 }
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Rubavu Beach Hotel",
+    "location": "Rubavu, Rwanda",
+    "city": "Rubavu",
+    "type": "Hotel",
+    "pricePerNight": 75,
+    "rating": 4.3,
+    "reviews": 143,
+    "amenities": ["Free WiFi", "Beach Access", "Restaurant", "Bar", "Parking"],
+    "images": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=800&auto=format&fit=crop"
+    ],
+    "description": "Relaxed beachside hotel on Lake Kivu with direct beach access, a lively bar, and sunset views that are simply unforgettable.",
+    "roomTypes": [
+      { "name": "Standard Room", "capacity": 2, "price": 75 },
+      { "name": "Beach Bungalow", "capacity": 3, "price": 115 }
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Kigali Heights Apartment",
+    "location": "Kigali, Rwanda",
+    "city": "Kigali",
+    "type": "Apartment",
+    "pricePerNight": 60,
+    "rating": 4.2,
+    "reviews": 98,
+    "amenities": ["Free WiFi", "Kitchen", "Air Conditioning", "Washer", "City View"],
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&auto=format&fit=crop"
+    ],
+    "description": "Stylish self-catering apartment in the heart of Kigali with a fully equipped kitchen and stunning city views. Perfect for extended stays.",
+    "roomTypes": [
+      { "name": "Studio", "capacity": 2, "price": 60 },
+      { "name": "1-Bedroom Apt", "capacity": 3, "price": 85 }
+    ]
+  },
+  {
+    "id": "8",
+    "name": "Serena Kigali",
+    "location": "Kigali, Rwanda",
+    "city": "Kigali",
+    "type": "Hotel",
+    "pricePerNight": 180,
+    "rating": 4.9,
+    "reviews": 621,
+    "amenities": ["Pool", "Spa", "Free WiFi", "Gym", "Restaurant", "Bar", "Breakfast"],
+    "images": [
+      "https://images.unsplash.com/photo-1455587734955-081b22074882?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1444201983204-c43cbd584d93?w=800&auto=format&fit=crop"
+    ],
+    "description": "Kigali's most iconic five-star hotel, set in lush tropical gardens. A landmark of luxury, business, and culture in the heart of the city.",
+    "roomTypes": [
+      { "name": "Superior Room", "capacity": 2, "price": 180 },
+      { "name": "Junior Suite", "capacity": 2, "price": 250 },
+      { "name": "Presidential Suite", "capacity": 4, "price": 500 }
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Bisate Eco Lodge",
+    "location": "Kinigi, Rwanda",
+    "city": "Kinigi",
+    "type": "Villa",
+    "pricePerNight": 350,
+    "rating": 5.0,
+    "reviews": 87,
+    "amenities": ["All-Inclusive", "Gorilla Trekking", "Free WiFi", "Fireplace", "Butler Service"],
+    "images": [
+      "https://images.unsplash.com/photo-1535083783855-eba2b0df1a4d?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=800&auto=format&fit=crop"
+    ],
+    "description": "Ultra-luxury eco lodge at the base of the Virunga volcanoes. Fully immersive gorilla trekking experience with butler service and gourmet dining.",
+    "roomTypes": [
+      { "name": "Forest Villa", "capacity": 2, "price": 350 },
+      { "name": "Crater Villa", "capacity": 2, "price": 420 }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Kivu Serena Hotel",
+    "location": "Gisenyi, Rwanda",
+    "city": "Gisenyi",
+    "type": "Hotel",
+    "pricePerNight": 140,
+    "rating": 4.7,
+    "reviews": 305,
+    "amenities": ["Pool", "Free WiFi", "Restaurant", "Bar", "Lake View", "Gym"],
+    "images": [
+      "https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&auto=format&fit=crop"
+    ],
+    "description": "Elegant hotel on the shores of Lake Kivu offering panoramic lake views, a lakeside pool, and the finest dining experience in western Rwanda.",
+    "roomTypes": [
+      { "name": "Lake View Room", "capacity": 2, "price": 140 },
+      { "name": "Premium Suite", "capacity": 3, "price": 210 }
+    ]
+  }
+]
